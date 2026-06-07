@@ -1,0 +1,9 @@
+USE master;
+GO
+
+IF DB_ID(N'OnlineStoreManager') IS NOT NULL
+BEGIN
+    ALTER DATABASE OnlineStoreManager SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+    DROP DATABASE OnlineStoreManager;
+END;
+GO
